@@ -58,7 +58,7 @@ const lessons: Lesson[] = [
     subtitle: "Curiosity in Orbit",
     description:
       "Step aboard the International Space Station to explore how astronauts and scientists experiment, problem-solve, and conduct research in orbit.",
-    grades: "3-12",
+    grades: "4-12",
     image: "/Lesson1.png",
     imageAlt: "International Space Station orbiting Earth",
     imageSide: "left",
@@ -68,7 +68,7 @@ const lessons: Lesson[] = [
       "Step into the boots of an astronaut to experience life beyond this world.",
       "Including mission control in Houston and a launchpad in Cape Canaveral, students will observe the journey to space to eventually set foot into the International Space Station. By participating in experiments actually done onboard the ISS, students will explore the scientific method and the science and engineering practices that allow important discoveries to be made and pivotal technologies to be developed.",
     ],
-    gradeList: range(3, 12),
+    gradeList: range(4, 12),
     skills: [
       "Communication & Collaboration",
       "Critical Thinking",
@@ -97,7 +97,7 @@ const lessons: Lesson[] = [
     subtitle: "Characteristics of Celestial Bodies",
     description:
       "Explore the planets and moons of our solar system, comparing their unique characteristics and discovering what makes Earth different.",
-    grades: "6-9",
+    grades: "4-9",
     image: "/Lesson2.png",
     imageAlt: "Earth, the Sun and a planet",
     imageSide: "right",
@@ -112,7 +112,7 @@ const lessons: Lesson[] = [
     intro: [
       "Take a virtual stroll through the solar system to explore the planets, their moons, and their unique characteristics. Discover how Earth's tilted axis affects the distribution of sunlight, creating seasons and influencing life on our planet. Through an immersive 3D experience, students will explore the relationship between the Earth, Sun, and Moon, uncover the causes of seasons and tides, and compare how planetary tilts affect other worlds.",
     ],
-    gradeList: range(6, 9),
+    gradeList: range(4, 9),
     skills: [
       "Cause and Effect",
       "Critical Thinking",
@@ -264,6 +264,34 @@ const lessons: Lesson[] = [
       },
     ],
   },
+  {
+    slug: "art-arena",
+    title: "Art Arena:",
+    subtitle: "Create in 3D",
+    description:
+      "Paint and sculpt in three dimensions, first on your own and then together with classmates on one shared canvas.",
+    grades: "3-12",
+    image: "/Lesson5.png",
+    imageAlt: "VR controller painting a landscape on a floating canvas",
+    imageSide: "left",
+    activities: ["Individual Instinct", "Collaborative Creation"],
+    breadcrumb: "Art Arena: Create in 3D",
+    intro: [
+      "Step inside your imagination in a shared virtual space where students draw and create together. Using the space around them, they explore how line, colour, shape and form communicate ideas, with a focus on creative expression, teamwork and careers in design.",
+    ],
+    gradeList: range(3, 12),
+    skills: ["Art Appreciation", "Artistic Vocabulary", "Colour Theory", "Creativity", "Fine Motor Control", "Scale and Proportion", "Self-Expression", "Spatial Design", "Visual Composition"],
+    details: [
+      {
+        title: "Individual Instinct",
+        text: "In a private space within the shared world, students experiment freely with 3D brushes, colour and form to bring a personal vision to life, taking creative risks before sharing their work.",
+      },
+      {
+        title: "Collaborative Creation",
+        text: "Students join a single canvas and combine their styles and ideas into one piece, negotiating creative direction and building on each other's contributions in real time.",
+      },
+    ],
+  },
 ];
 
 /* ---------------------------- CARD ---------------------------- */
@@ -396,16 +424,16 @@ function LessonDetail({
         </span>
       </h1>
 
-      <div className="relative mt-6 aspect-[11/10] w-full overflow-hidden rounded-lg md:aspect-[16/12]">
-        <Image
-          src={lesson.image}
-          alt={lesson.imageAlt}
-          fill
-          priority
-          className="object-cover"
-          sizes="(min-width: 768px) 640px, 100vw"
-        />
-      </div>
+      {/* natural proportions, so the picture is never cropped */}
+      <Image
+        src={lesson.image}
+        alt={lesson.imageAlt}
+        width={0}
+        height={0}
+        priority
+        className="mt-6 h-auto w-full rounded-lg"
+        sizes="(min-width: 768px) 660px, 100vw"
+      />
 
       <div className="mt-12 space-y-4 text-sm leading-6 md:text-[12px] md:leading-5">
         {lesson.intro.map((p) => (

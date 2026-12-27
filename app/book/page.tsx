@@ -2,9 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { GOOGLE_CALENDAR_URL } from "@/lib/calendar";
 
 /* ------------------------------------------------------------------ */
 /* DATA                                                               */
@@ -15,14 +16,14 @@ const lessons = [
     id: "iss",
     title: "ISS:",
     subtitle: "Curiosity in Orbit",
-    grades: "3-12",
+    grades: "4-12",
     image: "/Lesson1.png",
   },
   {
     id: "space-exploration",
     title: "Space Exploration:",
     subtitle: "Characteristics of Celestial Bodies",
-    grades: "6-9",
+    grades: "4-9",
     image: "/Lesson2.png",
   },
   {
@@ -38,6 +39,13 @@ const lessons = [
     subtitle: "Modelling the Atom",
     grades: "9-10",
     image: "/Lesson4.png",
+  },
+  {
+    id: "art-arena",
+    title: "Art Arena:",
+    subtitle: "Create in Virtual Reality",
+    grades: "3-12",
+    image: "/Lesson5.png",
   },
 ];
 
@@ -170,12 +178,52 @@ function SidePanel({ step }: { step: number }) {
 function LessonStep({
   selected,
   onToggle,
+  demo,
+  onToggleDemo,
 }: {
   selected: string[];
   onToggle: (id: string) => void;
+  demo: boolean;
+  onToggleDemo: () => void;
 }) {
   return (
     <div className="grid grid-cols-2 gap-3 md:gap-4">
+      {/* DEMO option */}
+      <div
+        role="checkbox"
+        aria-checked={demo}
+        tabIndex={0}
+        onClick={onToggleDemo}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onToggleDemo();
+          }
+        }}
+        className={`font-display col-span-2 flex cursor-pointer items-center gap-3 rounded-[10px] border px-4 py-3 text-left transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#1a85a0] ${
+          demo ? "border-[#0b1220] bg-[#DBF1FA]" : "border-gray-300 bg-white"
+        }`}
+      >
+        <span
+          aria-hidden
+          className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border ${
+            demo ? "border-green-600 bg-green-500" : "border-gray-300 bg-white"
+          }`}
+        >
+          {demo && (
+            <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M5 12l5 5 9-10" />
+            </svg>
+          )}
+        </span>
+        <span className="text-[11px] leading-4">
+          <span className="block font-bold">Request a Demo</span>
+          <span className="block text-gray-600">
+            Not sure yet? Try a short demo session first.
+          </span>
+        </span>
+      </div>
+
       {lessons.map((l) => {
         const active = selected.includes(l.id);
 
@@ -307,9 +355,11 @@ function Chevron({ direction }: { direction: "left" | "right" }) {
 function Calendar({
   value,
   onChange,
+  booked,
 }: {
-  value: string | null;
+  value: string[];
   onChange: (key: string) => void;
+  booked: string[];
 }) {
   const today = startOfDay(new Date());
 
@@ -392,20 +442,24 @@ function Calendar({
         {cells.map(({ date, current }) => {
           const key = toKey(date);
           const past = date < today;
+          const isBooked = booked.includes(key);
           // highlight only days of the month being shown
-          const isSelected = current && value === key;
+          const isSelected = current && value.includes(key);
           const isToday = current && toKey(today) === key;
 
           return (
             <button
               key={key}
               type="button"
-              disabled={past || !current}
+              disabled={past || !current || isBooked}
+              title={isBooked ? "Unavailable" : undefined}
               onClick={() => onChange(key)}
               aria-pressed={isSelected}
               className={`mx-auto flex h-8 w-8 items-center justify-center rounded text-xs transition ${
                 isSelected
                   ? "bg-[#1a85a0] font-bold text-white"
+                  : isBooked && current
+                  ? "cursor-not-allowed bg-gray-100 text-gray-400 line-through"
                   : isToday
                   ? "border border-indigo-400 text-[#0b1220]"
                   : current && !past
@@ -435,7 +489,8 @@ type FormState = {
   grades: string;
   students: string;
   notes: string;
-  date: string | null;
+  dates: string[];
+  demo: boolean;
 };
 
 const emptyForm: FormState = {
@@ -447,7 +502,8 @@ const emptyForm: FormState = {
   grades: "",
   students: "",
   notes: "",
-  date: null,
+  dates: [],
+  demo: false,
 };
 
 function BookingWidget() {
@@ -455,6 +511,7 @@ function BookingWidget() {
   const [form, setForm] = useState<FormState>(emptyForm);
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
+  const [viaEmail, setViaEmail] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const set = <K extends keyof FormState>(key: K, value: FormState[K]) => {
@@ -473,13 +530,33 @@ function BookingWidget() {
     }));
   };
 
+  const [booked, setBooked] = useState<string[]>([]);
+
+  useEffect(() => {
+    fetch("/api/availability")
+      .then((r) => (r.ok ? r.json() : { booked: [] }))
+      .then((d) => setBooked(Array.isArray(d.booked) ? d.booked : []))
+      .catch(() => setBooked([]));
+  }, []);
+
+  const toggleDate = (key: string) => {
+    setForm((f) => ({
+      ...f,
+      dates: f.dates.includes(key)
+        ? f.dates.filter((x) => x !== key)
+        : [...f.dates, key].sort(),
+    }));
+  };
+
+  const toggleDemo = () => setForm((f) => ({ ...f, demo: !f.demo }));
+
   const emailOk = /^\S+@\S+\.\S+$/.test(form.email);
 
   const canNext = [
-    form.lessons.length > 0,
+    form.lessons.length > 0 || form.demo,
     form.fullName.trim() !== "" && emailOk,
     form.grades.trim() !== "" && form.students.trim() !== "",
-    !!form.date,
+    form.dates.length > 0,
   ][step];
 
   const next = () => setStep((s) => Math.min(s + 1, 3));
@@ -493,6 +570,7 @@ function BookingWidget() {
   const submit = async () => {
     setSending(true);
     setError(null);
+    setViaEmail(false);
 
     const selectedLessons = lessons
       .filter((l) => form.lessons.includes(l.id))
@@ -506,7 +584,12 @@ function BookingWidget() {
       Organization: form.organization,
       "Grade Level(s)": form.grades,
       "Number of Students": form.students,
-      "Preferred Date": form.date ?? "",
+      "Preferred Date(s)": form.dates.join(", "),
+      "Booking Type": form.demo
+        ? form.lessons.length > 0
+          ? "Demo + lessons"
+          : "Demo"
+        : "Lessons",
       Lessons: selectedLessons,
       Notes: form.notes || "No additional notes.",
     };
@@ -548,6 +631,7 @@ function BookingWidget() {
         subject
       )}&body=${encodeURIComponent(body)}`;
 
+      setViaEmail(true);
       setSubmitted(true);
     } finally {
       setSending(false);
@@ -558,6 +642,7 @@ function BookingWidget() {
     setForm(emptyForm);
     setStep(0);
     setSubmitted(false);
+    setViaEmail(false);
     setError(null);
   };
 
@@ -569,20 +654,44 @@ function BookingWidget() {
       <div className="order-2 flex min-h-[340px] flex-col px-5 py-6 md:order-1 md:px-[42px] md:py-10">
         {submitted ? (
           <div className="flex flex-1 flex-col items-center justify-center text-center">
-            <h3 className="font-display text-sm font-bold">
-              Request sent. Thank you!
-            </h3>
+            {viaEmail ? (
+              <>
+                <h3 className="font-display text-sm font-bold">
+                  One more step: send the email
+                </h3>
 
-            <p className="mt-2 max-w-[260px] text-[11px] leading-4 text-gray-600">
-              A member of our team will contact you at {form.email} to
-              confirm the date, time, and details
-              {chosenLessons.length > 0
-                ? ` for ${chosenLessons
-                    .map((l) => `“${l.title} ${l.subtitle}”`)
-                    .join(", ")}`
-                : ""}
-              .
-            </p>
+                <p className="mt-2 max-w-[260px] text-[11px] leading-4 text-gray-600">
+                  Your request has not been sent yet. Please press Send in the
+                  email window that just opened. If nothing opened, email us at{" "}
+                  <a
+                    href={`mailto:${BOOKING_EMAIL}`}
+                    className="font-semibold text-[#1a85a0] underline"
+                  >
+                    {BOOKING_EMAIL}
+                  </a>
+                  .
+                </p>
+              </>
+            ) : (
+              <>
+              <h3 className="font-display text-sm font-bold">
+                Request sent. Thank you!
+              </h3>
+
+              <p className="mt-2 max-w-[260px] text-[11px] leading-4 text-gray-600">
+                A member of our team will contact you at {form.email} to
+                confirm the date, time, and details
+                {form.demo && chosenLessons.length === 0
+                  ? " for a demo session"
+                  : chosenLessons.length > 0
+                  ? ` for ${chosenLessons
+                      .map((l) => `“${l.title} ${l.subtitle}”`)
+                      .join(", ")}`
+                  : ""}
+                .
+              </p>
+              </>
+            )}
 
             <div className="mt-6">
               <OutlineButton onClick={reset}>Book another visit</OutlineButton>
@@ -592,7 +701,12 @@ function BookingWidget() {
           <>
             {/* STEP 1 */}
             {step === 0 && (
-              <LessonStep selected={form.lessons} onToggle={toggleLesson} />
+              <LessonStep
+                selected={form.lessons}
+                onToggle={toggleLesson}
+                demo={form.demo}
+                onToggleDemo={toggleDemo}
+              />
             )}
 
             {/* STEP 2 */}
@@ -678,11 +792,25 @@ function BookingWidget() {
             {step === 3 && (
               <div className="flex flex-1 flex-col">
                 <Calendar
-                  value={form.date}
-                  onChange={(key) => set("date", key)}
+                  value={form.dates}
+                  onChange={toggleDate}
+                  booked={booked}
                 />
 
-                <p className="mt-8 text-center text-[10px] font-semibold leading-4 text-[#0b1220]">
+                <p className="mt-3 text-center text-[10px] text-gray-600">
+                  Select one or more days. Grayed-out days are unavailable.
+                </p>
+
+                <a
+                  href={GOOGLE_CALENDAR_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 text-center text-[11px] font-semibold text-[#1a85a0] underline"
+                >
+                  View our Google Calendar
+                </a>
+
+                <p className="mt-6 text-center text-[10px] font-semibold leading-4 text-[#0b1220]">
                   Your booking is subject to availability.
                   <br />
                   A member of our team will contact you to confirm the date,
