@@ -250,6 +250,7 @@ const lessons = [
         description: "Paint and sculpt in three dimensions, first on your own and then together with classmates on one shared canvas.",
         grades: "3-12",
         image: "/Lesson5.png",
+        imagePosition: "50% 25%",
         imageAlt: "VR controller painting a landscape on a floating canvas",
         imageSide: "left",
         activities: [
@@ -301,15 +302,18 @@ const lessons = [
                             alt: lesson.imageAlt,
                             fill: true,
                             className: "object-cover",
+                            style: {
+                                objectPosition: lesson.imagePosition
+                            },
                             sizes: "(min-width: 768px) 340px, 100vw"
                         }, void 0, false, {
                             fileName: "[project]/app/lessons/page.tsx",
-                            lineNumber: 324,
+                            lineNumber: 326,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 319,
+                        lineNumber: 321,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -324,13 +328,13 @@ const lessons = [
                                         children: lesson.subtitle
                                     }, void 0, false, {
                                         fileName: "[project]/app/lessons/page.tsx",
-                                        lineNumber: 340,
+                                        lineNumber: 343,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 338,
+                                lineNumber: 341,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -338,7 +342,7 @@ const lessons = [
                                 children: lesson.description
                             }, void 0, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 345,
+                                lineNumber: 348,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -346,7 +350,7 @@ const lessons = [
                                 children: "Grades"
                             }, void 0, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 349,
+                                lineNumber: 352,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -354,19 +358,19 @@ const lessons = [
                                 children: lesson.grades
                             }, void 0, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 352,
+                                lineNumber: 355,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 333,
+                        lineNumber: 336,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 314,
+                lineNumber: 316,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -377,7 +381,7 @@ const lessons = [
                         children: "Activities:"
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 359,
+                        lineNumber: 362,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -386,24 +390,24 @@ const lessons = [
                                 children: a
                             }, a, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 364,
+                                lineNumber: 367,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 362,
+                        lineNumber: 365,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 358,
+                lineNumber: 361,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/lessons/page.tsx",
-        lineNumber: 309,
+        lineNumber: 311,
         columnNumber: 5
     }, this);
 }
@@ -421,7 +425,7 @@ _c = LessonCard;
                         children: "Home"
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 384,
+                        lineNumber: 387,
                         columnNumber: 9
                     }, this),
                     " > ",
@@ -432,7 +436,7 @@ _c = LessonCard;
                         children: "Explore"
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 388,
+                        lineNumber: 391,
                         columnNumber: 9
                     }, this),
                     " > ",
@@ -440,13 +444,13 @@ _c = LessonCard;
                         children: lesson.breadcrumb
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 392,
+                        lineNumber: 395,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 383,
+                lineNumber: 386,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -467,19 +471,19 @@ _c = LessonCard;
                             points: "15 5 8 12 15 19"
                         }, void 0, false, {
                             fileName: "[project]/app/lessons/page.tsx",
-                            lineNumber: 411,
+                            lineNumber: 414,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 401,
+                        lineNumber: 404,
                         columnNumber: 9
                     }, this),
                     "Lessons"
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 395,
+                lineNumber: 398,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -487,7 +491,7 @@ _c = LessonCard;
                 children: "Lesson details"
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 416,
+                lineNumber: 419,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -499,13 +503,13 @@ _c = LessonCard;
                         children: lesson.subtitle
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 422,
+                        lineNumber: 425,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 420,
+                lineNumber: 423,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -518,7 +522,7 @@ _c = LessonCard;
                 sizes: "(min-width: 768px) 660px, 100vw"
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 428,
+                lineNumber: 431,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -527,12 +531,12 @@ _c = LessonCard;
                         children: p
                     }, p, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 440,
+                        lineNumber: 443,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 438,
+                lineNumber: 441,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -540,7 +544,7 @@ _c = LessonCard;
                 children: "Grades"
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 444,
+                lineNumber: 447,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -550,12 +554,12 @@ _c = LessonCard;
                         children: g
                     }, g, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 449,
+                        lineNumber: 452,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 447,
+                lineNumber: 450,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -563,7 +567,7 @@ _c = LessonCard;
                 children: "Skills"
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 458,
+                lineNumber: 461,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -573,12 +577,12 @@ _c = LessonCard;
                         children: s
                     }, s, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 463,
+                        lineNumber: 466,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 461,
+                lineNumber: 464,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -586,7 +590,7 @@ _c = LessonCard;
                 children: "Activities"
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 472,
+                lineNumber: 475,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -598,7 +602,7 @@ _c = LessonCard;
                                 children: a.title
                             }, void 0, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 478,
+                                lineNumber: 481,
                                 columnNumber: 13
                             }, this),
                             a.text && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -606,7 +610,7 @@ _c = LessonCard;
                                 children: a.text
                             }, void 0, false, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 482,
+                                lineNumber: 485,
                                 columnNumber: 15
                             }, this),
                             a.objective && a.description && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
@@ -621,7 +625,7 @@ _c = LessonCard;
                                                     children: "Objective"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/lessons/page.tsx",
-                                                    lineNumber: 490,
+                                                    lineNumber: 493,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
@@ -629,18 +633,18 @@ _c = LessonCard;
                                                     children: "Description"
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/lessons/page.tsx",
-                                                    lineNumber: 491,
+                                                    lineNumber: 494,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/lessons/page.tsx",
-                                            lineNumber: 489,
+                                            lineNumber: 492,
                                             columnNumber: 19
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/app/lessons/page.tsx",
-                                        lineNumber: 488,
+                                        lineNumber: 491,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -652,7 +656,7 @@ _c = LessonCard;
                                                     children: a.objective
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/lessons/page.tsx",
-                                                    lineNumber: 496,
+                                                    lineNumber: 499,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -660,41 +664,41 @@ _c = LessonCard;
                                                     children: a.description
                                                 }, void 0, false, {
                                                     fileName: "[project]/app/lessons/page.tsx",
-                                                    lineNumber: 497,
+                                                    lineNumber: 500,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/app/lessons/page.tsx",
-                                            lineNumber: 495,
+                                            lineNumber: 498,
                                             columnNumber: 19
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/app/lessons/page.tsx",
-                                        lineNumber: 494,
+                                        lineNumber: 497,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 487,
+                                lineNumber: 490,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, `${a.title}-${i}`, true, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 477,
+                        lineNumber: 480,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 475,
+                lineNumber: 478,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/lessons/page.tsx",
-        lineNumber: 382,
+        lineNumber: 385,
         columnNumber: 5
     }, this);
 }
@@ -722,7 +726,7 @@ _c1 = LessonDetail;
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Header$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 530,
+                lineNumber: 533,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -734,12 +738,12 @@ _c1 = LessonDetail;
                         onBack: back
                     }, void 0, false, {
                         fileName: "[project]/app/lessons/page.tsx",
-                        lineNumber: 535,
+                        lineNumber: 538,
                         columnNumber: 13
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/app/lessons/page.tsx",
-                    lineNumber: 534,
+                    lineNumber: 537,
                     columnNumber: 11
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                     children: [
@@ -755,14 +759,14 @@ _c1 = LessonDetail;
                                     sizes: "100vw"
                                 }, void 0, false, {
                                     fileName: "[project]/app/lessons/page.tsx",
-                                    lineNumber: 541,
+                                    lineNumber: 544,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "absolute inset-0 -z-10 bg-gradient-to-b from-black/30 to-black/70"
                                 }, void 0, false, {
                                     fileName: "[project]/app/lessons/page.tsx",
-                                    lineNumber: 549,
+                                    lineNumber: 552,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -770,7 +774,7 @@ _c1 = LessonDetail;
                                     children: "Learning You Can Step Into"
                                 }, void 0, false, {
                                     fileName: "[project]/app/lessons/page.tsx",
-                                    lineNumber: 551,
+                                    lineNumber: 554,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -778,7 +782,7 @@ _c1 = LessonDetail;
                                     children: "Immersive VR lessons that help students explore complex concepts through experience - from planetary science to atomic structure."
                                 }, void 0, false, {
                                     fileName: "[project]/app/lessons/page.tsx",
-                                    lineNumber: 554,
+                                    lineNumber: 557,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -786,13 +790,13 @@ _c1 = LessonDetail;
                                     children: "Designed for Grades 3–12."
                                 }, void 0, false, {
                                     fileName: "[project]/app/lessons/page.tsx",
-                                    lineNumber: 559,
+                                    lineNumber: 562,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/lessons/page.tsx",
-                            lineNumber: 540,
+                            lineNumber: 543,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -805,7 +809,7 @@ _c1 = LessonDetail;
                                         children: "Explore our Lessons"
                                     }, void 0, false, {
                                         fileName: "[project]/app/lessons/page.tsx",
-                                        lineNumber: 567,
+                                        lineNumber: 570,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -815,45 +819,45 @@ _c1 = LessonDetail;
                                                 onOpen: open
                                             }, lesson.slug, false, {
                                                 fileName: "[project]/app/lessons/page.tsx",
-                                                lineNumber: 573,
+                                                lineNumber: 576,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/app/lessons/page.tsx",
-                                        lineNumber: 571,
+                                        lineNumber: 574,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/lessons/page.tsx",
-                                lineNumber: 566,
+                                lineNumber: 569,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/app/lessons/page.tsx",
-                            lineNumber: 565,
+                            lineNumber: 568,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/lessons/page.tsx",
-                    lineNumber: 538,
+                    lineNumber: 541,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 532,
+                lineNumber: 535,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Footer$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/app/lessons/page.tsx",
-                lineNumber: 586,
+                lineNumber: 589,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/lessons/page.tsx",
-        lineNumber: 529,
+        lineNumber: 532,
         columnNumber: 5
     }, this);
 }
@@ -870,12 +874,12 @@ function LessonsPage() {
         fallback: null,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(LessonsContent, {}, void 0, false, {
             fileName: "[project]/app/lessons/page.tsx",
-            lineNumber: 595,
+            lineNumber: 598,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/lessons/page.tsx",
-        lineNumber: 594,
+        lineNumber: 597,
         columnNumber: 5
     }, this);
 }

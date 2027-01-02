@@ -39,8 +39,10 @@ export function busyDates(ics: string, from: Date, to: Date): string[] {
     .getAllSubcomponents("vevent")
     .map((c) => new ICAL.Event(c));
   const changed = events.filter((e) => e.isRecurrenceException());
+  // unconfirmed requests (title starts with PENDING) don't block the day
   const cancelled = (e: ICAL.Event) =>
-    e.component.getFirstPropertyValue("status") === "CANCELLED";
+    e.component.getFirstPropertyValue("status") === "CANCELLED" ||
+    String(e.summary ?? "").startsWith("PENDING");
 
   for (const event of events) {
     if (event.isRecurrenceException()) {

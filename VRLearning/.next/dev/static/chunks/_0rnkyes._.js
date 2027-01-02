@@ -56,7 +56,8 @@ var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.sign
         title: "Art Arena:",
         subtitle: "Create in Virtual Reality",
         grades: "3-12",
-        image: "/Lesson5.png"
+        image: "/Lesson5.png",
+        imagePosition: "50% 25%"
     }
 ];
 const stepInfo = [
@@ -107,7 +108,7 @@ function OutlineButton({ children, onClick }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 96,
+        lineNumber: 97,
         columnNumber: 5
     }, this);
 }
@@ -121,7 +122,7 @@ function PrimaryButton({ children, onClick, disabled }) {
         children: children
     }, void 0, false, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 116,
+        lineNumber: 117,
         columnNumber: 5
     }, this);
 }
@@ -135,7 +136,7 @@ function SidePanel({ step }) {
                 children: stepInfo[step].title
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 130,
+                lineNumber: 131,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -143,7 +144,7 @@ function SidePanel({ step }) {
                 children: PANEL_TEXT
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 134,
+                lineNumber: 135,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
@@ -158,13 +159,13 @@ function SidePanel({ step }) {
                         children: i + 1
                     }, s.title, false, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 147,
+                        lineNumber: 148,
                         columnNumber: 13
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 138,
+                lineNumber: 139,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -175,13 +176,13 @@ function SidePanel({ step }) {
                 className: "absolute bottom-5 right-5 h-auto w-[72px]"
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 163,
+                lineNumber: 164,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 129,
+        lineNumber: 130,
         columnNumber: 5
     }, this);
 }
@@ -219,17 +220,17 @@ _c2 = SidePanel;
                                 d: "M5 12l5 5 9-10"
                             }, void 0, false, {
                                 fileName: "[project]/app/book/page.tsx",
-                                lineNumber: 215,
+                                lineNumber: 216,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 214,
+                            lineNumber: 215,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 207,
+                        lineNumber: 208,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -240,7 +241,7 @@ _c2 = SidePanel;
                                 children: "Request a Demo"
                             }, void 0, false, {
                                 fileName: "[project]/app/book/page.tsx",
-                                lineNumber: 220,
+                                lineNumber: 221,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -248,19 +249,19 @@ _c2 = SidePanel;
                                 children: "Not sure yet? Try a short demo session first."
                             }, void 0, false, {
                                 fileName: "[project]/app/book/page.tsx",
-                                lineNumber: 221,
+                                lineNumber: 222,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 219,
+                        lineNumber: 220,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 192,
+                lineNumber: 193,
                 columnNumber: 7
             }, this),
             lessons.map((l)=>{
@@ -286,10 +287,13 @@ _c2 = SidePanel;
                                     alt: "",
                                     fill: true,
                                     className: "object-cover",
+                                    style: {
+                                        objectPosition: l.imagePosition
+                                    },
                                     sizes: "(min-width: 768px) 190px, 45vw"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 249,
+                                    lineNumber: 250,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -308,23 +312,23 @@ _c2 = SidePanel;
                                             d: "M5 12l5 5 9-10"
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 276,
+                                            lineNumber: 278,
                                             columnNumber: 21
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/app/book/page.tsx",
-                                        lineNumber: 266,
+                                        lineNumber: 268,
                                         columnNumber: 19
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 257,
+                                    lineNumber: 259,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 248,
+                            lineNumber: 249,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -338,7 +342,7 @@ _c2 = SidePanel;
                                             children: l.title
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 289,
+                                            lineNumber: 291,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -346,13 +350,13 @@ _c2 = SidePanel;
                                             children: l.subtitle
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 290,
+                                            lineNumber: 292,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 284,
+                                    lineNumber: 286,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -365,19 +369,19 @@ _c2 = SidePanel;
                                             children: l.grades
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 299,
+                                            lineNumber: 301,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 293,
+                                    lineNumber: 295,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 283,
+                            lineNumber: 285,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -387,20 +391,20 @@ _c2 = SidePanel;
                             children: "Read more"
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 304,
+                            lineNumber: 306,
                             columnNumber: 13
                         }, this)
                     ]
                 }, l.id, true, {
                     fileName: "[project]/app/book/page.tsx",
-                    lineNumber: 231,
+                    lineNumber: 232,
                     columnNumber: 11
                 }, this);
             })
         ]
     }, void 0, true, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 190,
+        lineNumber: 191,
         columnNumber: 5
     }, this);
 }
@@ -425,12 +429,12 @@ function toKey(d) {
             points: direction === "left" ? "15 5 8 12 15 19" : "9 5 16 12 9 19"
         }, void 0, false, {
             fileName: "[project]/app/book/page.tsx",
-            lineNumber: 348,
+            lineNumber: 350,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 338,
+        lineNumber: 340,
         columnNumber: 5
     }, this);
 }
@@ -481,12 +485,12 @@ function Calendar({ value, onChange, booked }) {
                             direction: "left"
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 418,
+                            lineNumber: 420,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 411,
+                        lineNumber: 413,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -498,7 +502,7 @@ function Calendar({ value, onChange, booked }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 421,
+                        lineNumber: 423,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -510,18 +514,18 @@ function Calendar({ value, onChange, booked }) {
                             direction: "right"
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 431,
+                            lineNumber: 433,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 425,
+                        lineNumber: 427,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 410,
+                lineNumber: 412,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -532,7 +536,7 @@ function Calendar({ value, onChange, booked }) {
                             children: w
                         }, w, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 437,
+                            lineNumber: 439,
                             columnNumber: 11
                         }, this)),
                     cells.map(({ date, current })=>{
@@ -552,20 +556,20 @@ function Calendar({ value, onChange, booked }) {
                             children: date.getDate()
                         }, key, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 451,
+                            lineNumber: 453,
                             columnNumber: 13
                         }, this);
                     })
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 435,
+                lineNumber: 437,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 409,
+        lineNumber: 411,
         columnNumber: 5
     }, this);
 }
@@ -614,7 +618,7 @@ function BookingWidget() {
                         booked: []
                     }
             }["BookingWidget.useEffect"]).then({
-                "BookingWidget.useEffect": (d)=>setBooked(Array.isArray(d.booked) ? d.booked : [])
+                "BookingWidget.useEffect": (d)=>setBooked(Array.isArray(d.busy) ? d.busy : [])
             }["BookingWidget.useEffect"]).catch({
                 "BookingWidget.useEffect": ()=>setBooked([])
             }["BookingWidget.useEffect"]);
@@ -660,6 +664,19 @@ function BookingWidget() {
             Notes: form.notes || "No additional notes."
         };
         const subject = `New VR Learning Booking Request - ${form.fullName}`;
+        // add the request to Google Calendar; a failure here must not block the email
+        await fetch("/api/booking", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                dates: form.dates,
+                grades: form.grades,
+                students: form.students,
+                lessons: selectedLessons
+            })
+        }).catch(()=>null);
         try {
             const response = await fetch(`https://formsubmit.co/ajax/${BOOKING_EMAIL}`, {
                 method: "POST",
@@ -712,7 +729,7 @@ function BookingWidget() {
                                     children: "One more step: send the email"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 659,
+                                    lineNumber: 673,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -726,20 +743,20 @@ function BookingWidget() {
                                             children: BOOKING_EMAIL
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 666,
+                                            lineNumber: 680,
                                             columnNumber: 19
                                         }, this),
                                         "."
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 663,
+                                    lineNumber: 677,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 658,
+                            lineNumber: 672,
                             columnNumber: 15
                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                             children: [
@@ -748,7 +765,7 @@ function BookingWidget() {
                                     children: "Request sent. Thank you!"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 677,
+                                    lineNumber: 691,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -762,13 +779,13 @@ function BookingWidget() {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 681,
+                                    lineNumber: 695,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 676,
+                            lineNumber: 690,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -778,18 +795,18 @@ function BookingWidget() {
                                 children: "Book another visit"
                             }, void 0, false, {
                                 fileName: "[project]/app/book/page.tsx",
-                                lineNumber: 697,
+                                lineNumber: 711,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 696,
+                            lineNumber: 710,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/book/page.tsx",
-                    lineNumber: 656,
+                    lineNumber: 670,
                     columnNumber: 11
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                     children: [
@@ -800,7 +817,7 @@ function BookingWidget() {
                             onToggleDemo: toggleDemo
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 704,
+                            lineNumber: 718,
                             columnNumber: 15
                         }, this),
                         step === 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -811,7 +828,7 @@ function BookingWidget() {
                                     children: "Let us know how to reach you."
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 715,
+                                    lineNumber: 729,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -825,7 +842,7 @@ function BookingWidget() {
                                             onChange: (e)=>set("fullName", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 720,
+                                            lineNumber: 734,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -837,7 +854,7 @@ function BookingWidget() {
                                             onChange: (e)=>set("email", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 728,
+                                            lineNumber: 742,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -849,7 +866,7 @@ function BookingWidget() {
                                             onChange: (e)=>set("phone", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 737,
+                                            lineNumber: 751,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -860,19 +877,19 @@ function BookingWidget() {
                                             onChange: (e)=>set("organization", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 746,
+                                            lineNumber: 760,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 719,
+                                    lineNumber: 733,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 714,
+                            lineNumber: 728,
                             columnNumber: 15
                         }, this),
                         step === 2 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -883,7 +900,7 @@ function BookingWidget() {
                                     children: "Let us know about your group."
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 760,
+                                    lineNumber: 774,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -896,7 +913,7 @@ function BookingWidget() {
                                             onChange: (e)=>set("grades", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 765,
+                                            lineNumber: 779,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -908,7 +925,7 @@ function BookingWidget() {
                                             onChange: (e)=>set("students", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 772,
+                                            lineNumber: 786,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -918,19 +935,19 @@ function BookingWidget() {
                                             onChange: (e)=>set("notes", e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 781,
+                                            lineNumber: 795,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 764,
+                                    lineNumber: 778,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 759,
+                            lineNumber: 773,
                             columnNumber: 15
                         }, this),
                         step === 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -942,7 +959,7 @@ function BookingWidget() {
                                     booked: booked
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 794,
+                                    lineNumber: 808,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -950,7 +967,7 @@ function BookingWidget() {
                                     children: "Select one or more days. Grayed-out days are unavailable."
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 800,
+                                    lineNumber: 814,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -961,7 +978,7 @@ function BookingWidget() {
                                     children: "View our Google Calendar"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 804,
+                                    lineNumber: 818,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -970,20 +987,20 @@ function BookingWidget() {
                                         "Your booking is subject to availability.",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                             fileName: "[project]/app/book/page.tsx",
-                                            lineNumber: 815,
+                                            lineNumber: 829,
                                             columnNumber: 19
                                         }, this),
                                         "A member of our team will contact you to confirm the date, time, and details."
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 813,
+                                    lineNumber: 827,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 793,
+                            lineNumber: 807,
                             columnNumber: 15
                         }, this),
                         error && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -992,7 +1009,7 @@ function BookingWidget() {
                             children: error
                         }, void 0, false, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 823,
+                            lineNumber: 837,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1003,11 +1020,11 @@ function BookingWidget() {
                                     children: "Back"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 834,
+                                    lineNumber: 848,
                                     columnNumber: 17
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 836,
+                                    lineNumber: 850,
                                     columnNumber: 17
                                 }, this),
                                 step < 3 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(PrimaryButton, {
@@ -1016,7 +1033,7 @@ function BookingWidget() {
                                     children: "Next"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 840,
+                                    lineNumber: 854,
                                     columnNumber: 17
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(PrimaryButton, {
                                     onClick: submit,
@@ -1024,24 +1041,24 @@ function BookingWidget() {
                                     children: sending ? "Sending..." : "Submit a Request"
                                 }, void 0, false, {
                                     fileName: "[project]/app/book/page.tsx",
-                                    lineNumber: 844,
+                                    lineNumber: 858,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/app/book/page.tsx",
-                            lineNumber: 832,
+                            lineNumber: 846,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/book/page.tsx",
-                    lineNumber: 701,
+                    lineNumber: 715,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 654,
+                lineNumber: 668,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1050,18 +1067,18 @@ function BookingWidget() {
                     step: submitted ? 3 : step
                 }, void 0, false, {
                     fileName: "[project]/app/book/page.tsx",
-                    lineNumber: 855,
+                    lineNumber: 869,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 854,
+                lineNumber: 868,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 652,
+        lineNumber: 666,
         columnNumber: 5
     }, this);
 }
@@ -1072,7 +1089,7 @@ function BookingPage() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Header$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 868,
+                lineNumber: 882,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -1082,28 +1099,28 @@ function BookingPage() {
                     className: "bg-[#DBF1FA] px-4 py-10 sm:px-6 md:py-14",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(BookingWidget, {}, void 0, false, {
                         fileName: "[project]/app/book/page.tsx",
-                        lineNumber: 875,
+                        lineNumber: 889,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/app/book/page.tsx",
-                    lineNumber: 871,
+                    lineNumber: 885,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 870,
+                lineNumber: 884,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Footer$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/app/book/page.tsx",
-                lineNumber: 880,
+                lineNumber: 894,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/book/page.tsx",
-        lineNumber: 867,
+        lineNumber: 881,
         columnNumber: 5
     }, this);
 }
@@ -1680,13 +1697,12 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 "use strict";
 
 // Put this file at lib/calendar.ts (project root, next to app/ and components/).
-// Replace YOUR_CALENDAR_ID with the ID from Google Calendar:
-// Settings -> your calendar -> Integrate calendar.
+// The calendar ID comes from Google Calendar: Settings -> your calendar -> Integrate calendar.
 __turbopack_context__.s([
     "GOOGLE_CALENDAR_URL",
     ()=>GOOGLE_CALENDAR_URL
 ]);
-const GOOGLE_CALENDAR_URL = "https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_ID&ctz=America%2FToronto";
+const GOOGLE_CALENDAR_URL = "https://calendar.google.com/calendar/embed?src=c_121b45b9ed5cde625e940a4ac685a0da2eb779ca1f4f21c243ffd8982d31ac87%40group.calendar.google.com&ctz=America%2FToronto";
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

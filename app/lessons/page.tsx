@@ -22,6 +22,7 @@ type Lesson = {
   grades: string; // short label for the card
   image: string;
   imageAlt: string;
+  imagePosition?: string;
   imageSide: "left" | "right";
   activities: string[]; // card list
   // detail page
@@ -272,6 +273,7 @@ const lessons: Lesson[] = [
       "Paint and sculpt in three dimensions, first on your own and then together with classmates on one shared canvas.",
     grades: "3-12",
     image: "/Lesson5.png",
+    imagePosition: "50% 25%",
     imageAlt: "VR controller painting a landscape on a floating canvas",
     imageSide: "left",
     activities: ["Individual Instinct", "Collaborative Creation"],
@@ -326,6 +328,7 @@ function LessonCard({
             alt={lesson.imageAlt}
             fill
             className="object-cover"
+            style={{ objectPosition: lesson.imagePosition }}
             sizes="(min-width: 768px) 340px, 100vw"
           />
         </div>

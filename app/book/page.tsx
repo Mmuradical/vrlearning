@@ -46,6 +46,7 @@ const lessons = [
     subtitle: "Create in Virtual Reality",
     grades: "3-12",
     image: "/Lesson5.png",
+    imagePosition: "50% 25%",
   },
 ];
 
@@ -251,6 +252,7 @@ function LessonStep({
                 alt=""
                 fill
                 className="object-cover"
+                style={{ objectPosition: l.imagePosition }}
                 sizes="(min-width: 768px) 190px, 45vw"
               />
 
@@ -535,7 +537,7 @@ function BookingWidget() {
   useEffect(() => {
     fetch("/api/availability")
       .then((r) => (r.ok ? r.json() : { booked: [] }))
-      .then((d) => setBooked(Array.isArray(d.booked) ? d.booked : []))
+      .then((d) => setBooked(Array.isArray(d.busy) ? d.busy : []))
       .catch(() => setBooked([]));
   }, []);
 
@@ -595,6 +597,18 @@ function BookingWidget() {
     };
 
     const subject = `New VR Learning Booking Request - ${form.fullName}`;
+
+    // add the request to Google Calendar; a failure here must not block the email
+    await fetch("/api/booking", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        dates: form.dates,
+        grades: form.grades,
+        students: form.students,
+        lessons: selectedLessons,
+      }),
+    }).catch(() => null);
 
     try {
       const response = await fetch(
